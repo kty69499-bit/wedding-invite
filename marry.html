@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ບັດເຊີນງານວິວາ - ທ້າວ ກ & ນາງ ຂ</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Google Fonts for Lao (Noto Sans Lao) and Elegant Script (Playfair Display) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <!-- Load Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        lao: ['"Noto Sans Lao"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        gold: {
+                            100: '#FBF5E6',
+                            200: '#F4E4B8',
+                            300: '#E8CC82',
+                            400: '#D4AF37',
+                            500: '#B89122',
+                            600: '#9A7418',
+                        },
+                        cream: '#FAF9F6',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Sans Lao', sans-serif;
+            background-color: #FAF9F6;
+            color: #333;
+        }
+        .gold-gradient {
+            background: linear-gradient(135deg, #D4AF37 0%, #F4E4B8 50%, #B89122 100%);
+        }
+        .gold-text-gradient {
+            background: linear-gradient(135deg, #B89122 0%, #D4AF37 50%, #9A7418 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.25);
+        }
+        /* Smooth fade-in animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-gold-200 selection:text-gold-600">
+
+    <!-- Main Container -->
+    <div class="max-w-3xl mx-auto px-4 py-8 sm:py-12 space-y-8">
+
+        <!-- Hero Section / Invitation Card -->
+        <header class="glass-card rounded-3xl shadow-xl overflow-hidden text-center relative animate-fade-in border-t-4 border-gold-400">
+            <!-- Decorative Header Banner -->
+            <div class="relative h-64 sm:h-80 w-full overflow-hidden">
+                <img 
+                    src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1200&q=80" 
+                    alt="Wedding Banner" 
+                    class="w-full h-full object-cover"
+                    onerror="this.src='https://placehold.co/1200x600/F4E4B8/9A7418?text=Wedding+Invitation'"
+                >
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent flex flex-col justify-end p-6 sm:p-10 text-white">
+                    <p class="uppercase tracking-[0.25em] text-xs sm:text-sm text-gold-200 mb-2 font-serif">The Wedding Invitation</p>
+                    <h1 class="text-3xl sm:text-5xl font-bold tracking-wide drop-shadow-md">
+                        ທ້າວ ກ <span class="font-serif italic text-gold-300 mx-2">&amp;</span> ນາງ ຂ
+                    </h1>
+                </div>
+            </div>
+
+            <!-- Invitation Content -->
+            <div class="p-6 sm:p-10 space-y-6">
+                <!-- Special Guest Greeting -->
+                <div class="inline-block bg-gold-100/80 border border-gold-300 rounded-2xl px-6 py-4 shadow-sm">
+                    <p class="text-sm text-gray-500 mb-1">ຂໍຖືເປັນກຽດຢ່າງສູງຂໍຮຽນເຊີນ</p>
+                    <h2 class="text-2xl sm:text-3xl font-bold gold-text-gradient">
+                        ທ່ານ ຄ
+                    </h2>
+                    <p class="text-xs sm:text-sm text-gray-500 mt-1">(ພ້ອມດ້ວຍຄອບຄົວ)</p>
+                </div>
+
+                <p class="text-gray-600 leading-relaxed text-sm sm:text-base max-w-xl mx-auto">
+                    ເຂົ້າຮ່ວມເປັນສັກຂີພິຍານ ແລະ ອວຍພອນໄຊໃຫ້ແກ່ພິທີມຸງຄຸນສົມລົດ ລະຫວ່າງ <strong>ທ້າວ ກ</strong> ແລະ <strong>ນາງ ຂ</strong> ເພື່ອເປັນສິລິມຸງຄຸນໃຫ້ແກ່ຄູ່ບ່າວສາວ.
+                </p>
+
+                <!-- Event Date & Time -->
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-8 py-4 border-y border-gold-200/60">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-gold-100 flex items-center justify-center text-gold-500">
+                            <i class="fa-regular fa-calendar-check text-lg"></i>
+                        </div>
+                        <div class="text-left">
+                            <p class="text-xs text-gray-400">ວັນທີຈັດງານ</p>
+                            <p class="font-semibold text-gray-800">ວັນເສົາ 14 ກຸມພາ 2027</p>
+                        </div>
+                    </div>
+                    <div class="hidden sm:block w-px h-10 bg-gold-200"></div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-gold-100 flex items-center justify-center text-gold-500">
+                            <i class="fa-regular fa-clock text-lg"></i>
+                        </div>
+                        <div class="text-left">
+                            <p class="text-xs text-gray-400">ເວລາ</p>
+                            <p class="font-semibold text-gray-800">18:00 ໂມງ ເປັນຕົ້ນໄປ</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Countdown Timer -->
+                <div class="pt-2">
+                    <p class="text-xs uppercase tracking-widest text-gold-600 font-semibold mb-3">
+                        ນັບຖອຍຫຼັງສູ່ວັນສຳຄັນ
+                    </p>
+                    <div id="countdown" class="grid grid-cols-4 gap-2 sm:gap-4 max-w-md mx-auto">
+                        <div class="bg-white border border-gold-200 rounded-2xl p-3 shadow-sm">
+                            <span id="days" class="block text-2xl sm:text-3xl font-bold text-gray-800">00</span>
+                            <span class="text-xs text-gray-500">ວັນ</span>
+                        </div>
+                        <div class="bg-white border border-gold-200 rounded-2xl p-3 shadow-sm">
+                            <span id="hours" class="block text-2xl sm:text-3xl font-bold text-gray-800">00</span>
+                            <span class="text-xs text-gray-500">ຊົ່ວໂມງ</span>
+                        </div>
+                        <div class="bg-white border border-gold-200 rounded-2xl p-3 shadow-sm">
+                            <span id="minutes" class="block text-2xl sm:text-3xl font-bold text-gray-800">00</span>
+                            <span class="text-xs text-gray-500">ນາທີ</span>
+                        </div>
+                        <div class="bg-white border border-gold-200 rounded-2xl p-3 shadow-sm">
+                            <span id="seconds" class="block text-2xl sm:text-3xl font-bold text-gold-500">00</span>
+                            <span class="text-xs text-gray-500">ວິນາທີ</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Location Section (Eiffel Tower, France) -->
+        <section class="glass-card rounded-3xl shadow-lg p-6 sm:p-8 text-center space-y-5">
+            <div class="w-12 h-12 rounded-full bg-gold-100 text-gold-500 flex items-center justify-center mx-auto text-xl">
+                <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+                <h3 class="text-xl sm:text-2xl font-bold text-gray-800">ສະຖານທີ່ຈັດງານ</h3>
+                <p class="text-gray-600 mt-1">ຫໍໄອເຟວ (Eiffel Tower), ປາຣີ, ປະເທດຝຣັ່ງ</p>
+                <p class="text-xs text-gray-400">Champ de Mars, 5 Av. Anatole France, 75007 Paris, France</p>
+            </div>
+            
+            <!-- Embedded Map Preview -->
+            <div class="rounded-2xl overflow-hidden border border-gold-200 shadow-inner h-56 sm:h-64 w-full bg-gray-100">
+                <iframe 
+                    title="Eiffel Tower Map"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.9916256937595!2d2.2922926156743895!3d48.85837007928746!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e2964e34e2d%3A0x8ddca9ee380ef7e0!2sEiffel%20Tower!5e0!3m2!1sen!2sla!4v1678888888888!5m2!1sen!2sla" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+            <a 
+                href="https://maps.google.com/?q=Eiffel+Tower,Paris,France" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2 gold-gradient text-white font-semibold px-6 py-3 rounded-full shadow-md hover:shadow-lg transform hover:-translate-y-0.5 transition duration-200 text-sm sm:text-base"
+            >
+                <i class="fa-solid fa-diamond-turn-right"></i>
+                ເປີດໃນ Google Maps
+            </a>
+        </section>
+
+        <!-- QR Code Entry Pass & Gift Transfer Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            
+            <!-- Check-in QR Code for Guest C -->
+            <section class="glass-card rounded-3xl shadow-lg p-6 sm:p-8 text-center flex flex-col justify-between space-y-4">
+                <div class="space-y-2">
+                    <span class="inline-block bg-emerald-100 text-emerald-700 text-xs font-semibold px-3 py-1 rounded-full">
+                        <i class="fa-solid fa-ticket mr-1"></i> ບັດຜ່ານເຂົ້າງານ
+                    </span>
+                    <h3 class="text-xl font-bold text-gray-800">QR Code ສະແກນເຂົ້າງານ</h3>
+                    <p class="text-xs text-gray-500">ກະລຸນາສະແດງ QR ນີ້ຕໍ່ໜ້າງານ (ສຳລັບ: <strong>ທ່ານ ຄ</strong>)</p>
+                </div>
+
+                <div class="bg-white p-4 rounded-2xl border-2 border-dashed border-gold-300 inline-block mx-auto shadow-sm">
+                    <img 
+                        src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=INVITE-GUEST-C-WEDDING-G-AND-KH" 
+                        alt="Entry QR Code" 
+                        class="w-40 h-40 mx-auto rounded-lg"
+                        onerror="this.src='https://placehold.co/180x180/FFFFFF/333333?text=Entry+QR'"
+                    >
+                </div>
+
+                <div class="text-xs text-gray-400">
+                    ລະຫັດແຂກ: <span class="font-mono font-semibold text-gray-600">VIP-C-2027</span>
+                </div>
+            </section>
+
+            <!-- Gift / Money Transfer QR Code -->
+            <section class="glass-card rounded-3xl shadow-lg p-6 sm:p-8 text-center flex flex-col justify-between space-y-4">
+                <div class="space-y-2">
+                    <span class="inline-block bg-gold-100 text-gold-600 text-xs font-semibold px-3 py-1 rounded-full">
+                        <i class="fa-solid fa-gift mr-1"></i> ມອບຂອງຂວັນ / ໂອນເງິນ
+                    </span>
+                    <h3 class="text-xl font-bold text-gray-800">QR Code ໂອນເງິນ</h3>
+                    <p class="text-xs text-gray-500">ສຳລັບທ່ານທີ່ບໍ່ສະດວກເຂົ້າຮ່ວມ ຫຼື ຕ້ອງການໂອນອວຍພອນ</p>
+                </div>
+
+                <div class="bg-white p-4 rounded-2xl border border-gold-200 inline-block mx-auto shadow-sm">
+                    <img 
+                        src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=BCEL-ONEPAY-ACCOUNT-010-12-00-123456789-001" 
+                        alt="Transfer QR Code" 
+                        class="w-40 h-40 mx-auto rounded-lg"
+                        onerror="this.src='https://placehold.co/180x180/FFFFFF/B89122?text=OnePay+QR'"
+                    >
+                </div>
+
+                <div class="space-y-2">
+                    <p class="text-sm font-semibold text-gray-700">ທະນາຄານ BCEL (ທ້າວ ກ)</p>
+                    <div class="flex items-center justify-center gap-2 bg-gray-100 rounded-xl px-3 py-2 text-xs sm:text-sm font-mono text-gray-700">
+                        <span id="account-number">010-12-00-123456789-001</span>
+                        <button 
+                            onclick="copyAccount()" 
+                            class="text-gold-600 hover:text-gold-500 p-1 rounded transition"
+                            title="ຄັດລອກເລກບັນຊີ"
+                        >
+                            <i class="fa-regular fa-copy"></i>
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Upload Transfer Slip Section -->
+        <section class="glass-card rounded-3xl shadow-lg p-6 sm:p-8 space-y-5">
+            <div class="text-center">
+                <h3 class="text-xl sm:text-2xl font-bold text-gray-800">
+                    <i class="fa-solid fa-cloud-arrow-up text-gold-500 mr-2"></i>ອັບໂຫຼດຮູບການໂອນເງິນ
+                </h3>
+                <p class="text-xs sm:text-sm text-gray-500 mt-1">ແນບຫຼັກຖານການໂອນ (ສະລິບ) ເພື່ອໃຫ້ຄູ່ບ່າວສາວຮັບຊາບ</p>
+            </div>
+
+            <form id="slip-form" onsubmit="handleSlipSubmit(event)" class="space-y-4 max-w-lg mx-auto">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">ຊື່ຜູ້ໂອນ</label>
+                    <input 
+                        type="text" 
+                        id="sender-name" 
+                        value="ທ່ານ ຄ"
+                        required
+                        class="w-full px-4 py-2.5 rounded-xl border border-gray-300 focus:ring-2 focus:ring-gold-400 focus:border-gold-400 outline-none text-sm"
+                    >
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">ເລືອກຮູບສະລິບ</label>
+                    <label 
+                        for="slip-upload" 
+                        class="flex flex-col items-center justify-center w-full h-36 border-2 border-gold-300 border-dashed rounded-2xl cursor-pointer bg-gold-100/30 hover:bg-gold-100/60 transition"
+                    >
+                        <div id="upload-placeholder" class="flex flex-col items-center justify-center pt-5 pb-6 text-gray-500">
+                            <i class="fa-regular fa-image text-3xl text-gold-500 mb-2"></i>
+                            <p class="text-xs sm:text-sm"><span class="font-semibold text-gold-600">ກົດເພື່ອເລືອກຮູບ</span> ຫຼື ລາກມາວາງ</p>
+                            <p class="text-[11px] text-gray-400 mt-1">ຮອງຮັບ JPG, PNG</p>
+                        </div>
+                        <img id="slip-preview" class="hidden h-full max-h-32 w-auto object-contain rounded-lg p-1" alt="Slip Preview">
+                        <input id="slip-upload" type="file" accept="image/*" class="hidden" onchange="previewSlip(event)" />
+                    </label>
+                </div>
+
+                <button 
+                    type="submit" 
+                    class="w-full gold-gradient text-white font-semibold py-3 rounded-xl shadow-md hover:shadow-lg transition text-sm sm:text-base"
+                >
+                    <i class="fa-solid fa-paper-plane mr-2"></i>ສົ່ງຫຼັກຖານການໂອນ
+                </button>
+            </form>
+        </section>
+
+        <!-- Guestbook / Wishes Section -->
+        <section class="glass-card rounded-3xl shadow-lg p-6 sm:p-8 space-y-6">
+            <div class="text-center">
+                <h3 class="text-xl sm:text-2xl font-bold text-gray-800">
+                    <i class="fa-solid fa-heart text-rose-400 mr-2"></i>ຂຽນຄຳອວຍພອນ
+                </h3>
+                <p class="text-xs sm:text-sm text-gray-500 mt-1">ຮ່ວມສົ່ງຄຳອວຍພອນໃຫ້ແກ່ ທ້າວ ກ &amp; ນາງ ຂ</p>
+            </div>
+
+            <!-- Wish Form -->
+            <form id="wish-form" onsubmit="handleWishSubmit(event)" class="space-y-4 max-w-lg mx-auto">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">ຊື່ຂອງທ່ານ</label>
+                    <input 
+                        type="text" 
+                        id="wish-name" 
+                        value="ທ່ານ ຄ"
+                        required
+                        class="w-full px-4 py-2.5 rounded-xl border border-gray-300 focus:ring-2 focus:ring-gold-400 focus:border-gold-400 outline-none text-sm"
+                    >
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">ຄຳອວຍພອນ</label>
+                    <textarea 
+                        id="wish-message" 
+                        rows="3" 
+                        placeholder="ຂໍອວຍພອນໃຫ້ຄູ່ບ່າວສາວ..."
+                        required
+                        class="w-full px-4 py-2.5 rounded-xl border border-gray-300 focus:ring-2 focus:ring-gold-400 focus:border-gold-400 outline-none text-sm"
+                    ></textarea>
+                </div>
+                <button 
+                    type="submit" 
+                    class="w-full bg-gray-800 hover:bg-gray-900 text-white font-semibold py-3 rounded-xl shadow-md transition text-sm sm:text-base"
+                >
+                    <i class="fa-regular fa-paper-plane mr-2"></i>ສົ່ງຄຳອວຍພອນ
+                </button>
+            </form>
+
+            <!-- Wishes List -->
+            <div class="border-t border-gold-200/60 pt-6">
+                <h4 class="text-sm font-semibold text-gray-600 mb-4">ຄຳອວຍພອນຫຼ້າສຸດ</h4>
+                <div id="wishes-list" class="space-y-3 max-h-72 overflow-y-auto pr-1">
+                    <!-- Sample Wish -->
+                    <div class="bg-white border border-gold-100 rounded-2xl p-4 shadow-sm">
+                        <div class="flex items-center justify-between mb-1">
+                            <span class="font-bold text-gray-800 text-sm">ທ່ານ ງ</span>
+                            <span class="text-[11px] text-gray-400">ມື້ນີ້</span>
+                        </div>
+                        <p class="text-gray-600 text-sm">ຂໍໃຫ້ທ້າວ ກ ແລະ ນາງ ຂ ຄອງຮັກກັນຍືນຍາວ ມີຄວາມສຸກຕະຫຼອດໄປເດີ້!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center text-xs text-gray-400 py-4">
+            <p class="font-serif italic text-gold-500 text-sm mb-1">With Love, ທ້າວ ກ &amp; ນາງ ຂ</p>
+            <p>&copy; 2027 Wedding Invitation. All Rights Reserved.</p>
+        </footer>
+    </div>
+
+    <!-- Custom Toast Notification (Instead of alert()) -->
+    <div id="toast" class="fixed bottom-5 right-5 left-5 sm:left-auto sm:w-80 bg-gray-900 text-white px-5 py-3.5 rounded-2xl shadow-2xl transform translate-y-24 opacity-0 transition-all duration-300 z-50 flex items-center gap-3 text-sm">
+        <i id="toast-icon" class="fa-solid fa-circle-check text-emerald-400 text-lg"></i>
+        <span id="toast-message">ສຳເລັດແລ້ວ!</span>
+    </div>
+
+    <script>
+        // 1. Toast Notification Helper
+        function showToast(message, isSuccess = true) {
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toast-message');
+            const toastIcon = document.getElementById('toast-icon');
+
+            toastMsg.textContent = message;
+            toastIcon.className = isSuccess 
+                ? 'fa-solid fa-circle-check text-emerald-400 text-lg' 
+                : 'fa-solid fa-circle-exclamation text-amber-400 text-lg';
+
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 3500);
+        }
+
+        // 2. Countdown Timer Logic (Target: Feb 14, 2027 18:00:00)
+        const weddingDate = new Date("Feb 14, 2027 18:00:00").getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = weddingDate - now;
+
+            if (distance < 0) {
+                document.getElementById('countdown').innerHTML = 
+                    '<div class="col-span-4 text-gold-600 font-bold py-2">ມື້ນີ້ແມ່ນວັນງານມຸງຄຸນສົມລົດ!</div>';
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById('days').textContent = String(days).padStart(2, '0');
+            document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+            document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+        }
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+
+        // 3. Copy Bank Account Number
+        function copyAccount() {
+            const accText = document.getElementById('account-number').textContent;
+            const tempInput = document.createElement('input');
+            tempInput.value = accText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast('ຄັດລອກເລກບັນຊີສຳເລັດແລ້ວ!');
+            } catch (err) {
+                showToast('ບໍ່ສາມາດຄັດລອກໄດ້, ກະລຸນາຄັດລອກດ້ວຍຕົນເອງ', false);
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        // 4. Slip Image Preview & Upload Handling
+        function previewSlip(event) {
+            const file = event.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    const preview = document.getElementById('slip-preview');
+                    const placeholder = document.getElementById('upload-placeholder');
+                    preview.src = e.target.result;
+                    preview.classList.remove('hidden');
+                    placeholder.classList.add('hidden');
+                }
+                reader.readAsDataURL(file);
+            }
+        }
+
+        function handleSlipSubmit(event) {
+            event.preventDefault();
+            const fileInput = document.getElementById('slip-upload');
+            if (!fileInput.files || fileInput.files.length === 0) {
+                showToast('ກະລຸນາເລືອກຮູບສະລິບກ່ອນສົ່ງ!', false);
+                return;
+            }
+            const sender = document.getElementById('sender-name').value;
+            showToast(`ຂອບໃຈ ${sender} ຫຼາຍໆ! ລະບົບໄດ້ຮັບສະລິບແລ້ວ.`);
+            
+            // Reset preview
+            document.getElementById('slip-form').reset();
+            document.getElementById('slip-preview').classList.add('hidden');
+            document.getElementById('upload-placeholder').classList.remove('hidden');
+            document.getElementById('sender-name').value = 'ທ່ານ ຄ';
+        }
+
+        // 5. Guestbook Wish Submission
+        function handleWishSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById('wish-name').value.trim();
+            const message = document.getElementById('wish-message').value.trim();
+
+            if (!name || !message) return;
+
+            const wishesList = document.getElementById('wishes-list');
+            const newWish = document.createElement('div');
+            newWish.className = 'bg-white border border-gold-200 rounded-2xl p-4 shadow-sm animate-fade-in';
+            newWish.innerHTML = `
+                <div class="flex items-center justify-between mb-1">
+                    <span class="font-bold text-gray-800 text-sm">${escapeHTML(name)}</span>
+                    <span class="text-[11px] text-emerald-600 font-medium">ຫາກໍ່ສົ່ງ</span>
+                </div>
+                <p class="text-gray-600 text-sm">${escapeHTML(message)}</p>
+            `;
+
+            wishesList.prepend(newWish);
+            document.getElementById('wish-message').value = '';
+            showToast('ສົ່ງຄຳອວຍພອນສຳເລັດແລ້ວ! ຂອບໃຈຫຼາຍໆ.');
+        }
+
+        // Basic XSS protection helper
+        function escapeHTML(str) {
+            return str.replace(/[&<>'"]/g, 
+                tag => ({
+                    '&': '&amp;',
+                    '<': '&lt;',
+                    '>': '&gt;',
+                    "'": '&#39;',
+                    '"': '&quot;'
+                }[tag] || tag)
+            );
+        }
+    </script>
+</body>
+</html>
